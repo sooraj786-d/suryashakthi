@@ -1,0 +1,8 @@
+{
+  "name": "Surya-Shakti Solar Monitor",
+  "description": "Surya-Shakti is a personal energy dashboard for solar-enabled homes. It turns raw electrical data into a Visual Energy Budget, calculates savings, and provides real-time solar coach insights using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
